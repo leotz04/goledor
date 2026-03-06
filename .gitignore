@@ -1,0 +1,41 @@
+# Archivos/carpetas del sistema
+.anchor
+.DS_Store
+.env
+.env.local
+Thumbs.db
+
+# Build outputs
+target/
+dist/
+build/
+out/
+
+# Node modules
+node_modules/
+.yarn
+
+# Rust
+**/*.rs.bk
+Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Keys and sensitive files
+*.key
+*.pem
+*.json.bak
+**/*-keypair.json
+
+# Testing
+test-ledger
+.anchor-buf
+
+# Logs
+*.log
+npm-debug.log*
